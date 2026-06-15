@@ -1,16 +1,84 @@
-# React + Vite
+# Student Marks Submission Form
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
 
-Currently, two official plugins are available:
+This is a simple React application that collects and displays student marks. The application allows users to enter a student's name, subject name, and mark, then displays the submitted details along with the student's result (Pass/Fail).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+* Enter Student Name
+* Enter Subject Name
+* Enter Mark
+* Submit student details
+* Display submitted data
+* Pass/Fail result calculation
+* Built using React Functional Components
+* Uses React useState Hook
+* Controlled Input Fields
+* Event Handling
+* Conditional Rendering
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+* React
+* JavaScript (ES6+)
+* Vite
+* CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Pass/Fail Criteria
+
+* Mark >= 35 → Pass
+* Mark < 35 → Fail
+
+## Project Structure
+
+```text
+src/
+├── App.jsx
+├── App.css
+├── main.jsx
+└── index.css
+```
+
+## Installation
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/Allwyn00744/student-marks-form.git
+```
+
+2. Navigate to the project folder
+
+```bash
+cd student-marks-form
+```
+
+3. Install dependencies
+
+```bash
+npm install
+```
+
+4. Run the development server
+
+```bash
+npm run dev
+```
+
+## Concepts Learned
+
+* React Components
+* JSX
+* State Management using useState
+* Controlled Components
+* Event Handling
+* Conditional Rendering
+* Ternary Operator
+* Basic Form Handling
+
+## Author
+
+Allwyn Jeffo Raj
+B.Tech CSE (AI & ML)
+Joy University
